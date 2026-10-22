@@ -1,0 +1,4 @@
+controller,successful_runs,average_queue_mean,average_queue_std,average_waiting_mean,average_waiting_std,vehicles_arrived_mean,vehicles_arrived_std
+Fixed,5,9.958,0.276,3.786,0.117,451.6,0.548
+Adaptive,5,10.119,0.417,4.34,0.231,460.2,7.085
+ML-Assisted,5,8.064,0.25,2.826,0.129,461.8,2.387

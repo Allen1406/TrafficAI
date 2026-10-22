@@ -1,0 +1,19 @@
+
+<routes>
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5"
+           sigma="0.5" length="5" maxSpeed="13.89"/>
+
+    <route id="north_south" edges="N_J J_S"/>
+    <route id="south_north" edges="S_J J_N"/>
+    <route id="east_west" edges="E_J J_W"/>
+    <route id="west_east" edges="W_J J_E"/>
+
+    <flow id="NS_traffic" type="car" route="north_south"
+          begin="0" end="600" vehsPerHour="600"/>
+    <flow id="SN_traffic" type="car" route="south_north"
+          begin="0" end="600" vehsPerHour="600"/>
+    <flow id="EW_traffic" type="car" route="east_west"
+          begin="0" end="600" vehsPerHour="900"/>
+    <flow id="WE_traffic" type="car" route="west_east"
+          begin="0" end="600" vehsPerHour="900"/>
+</routes>
