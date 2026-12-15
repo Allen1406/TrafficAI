@@ -1,9 +1,9 @@
 controller,seed,average_queue,average_waiting,vehicles_arrived,status
-Fixed,42,10.39,3.972,451,success
-Fixed,123,10.032,3.797,451,success
-Fixed,456,9.655,3.656,452,success
-Fixed,789,9.84,3.737,452,success
-Fixed,1011,9.875,3.766,452,success
+Fixed,42,10.382,3.978,451,success
+Fixed,123,10.025,3.803,451,success
+Fixed,456,9.645,3.662,452,success
+Fixed,789,9.832,3.743,452,success
+Fixed,1011,9.867,3.772,451,success
 Adaptive,42,9.528,4.036,453,success
 Adaptive,123,10.093,4.276,466,success
 Adaptive,456,10.01,4.282,452,success

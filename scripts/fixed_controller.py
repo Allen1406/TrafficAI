@@ -52,7 +52,6 @@ try:
         ])
 
         while traci.simulation.getTime() < SIMULATION_END:
-            traci.simulationStep()
 
             now = traci.simulation.getTime()
 
@@ -104,6 +103,8 @@ try:
                 if vehicle_count else 0,
                 arrived
             ])
+
+            traci.simulationStep()
 
 finally:
     traci.close()

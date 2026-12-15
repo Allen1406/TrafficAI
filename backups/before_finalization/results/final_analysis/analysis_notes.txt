@@ -1,0 +1,11 @@
+Final traffic-controller analysis
+Input file: D:\WebDev\TrafficAI\results\fair_metrics_per_seed.csv
+Common seeds: [42, 123, 456, 789, 1011]
+Number of common seeds: 5
+Error bars show sample standard deviation across seeds.
+Paired tests compare controllers using matching random-seed values.
+Positive mean improvement favors RL for every listed metric.
+The paired t-test assumes normally distributed paired differences.
+With few seeds, both tests have limited statistical power.
+Three metrics and three RL comparisons create multiple-testing concerns.
+No test establishes RL convergence or universal superiority.

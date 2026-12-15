@@ -1,4 +1,5 @@
 time_seconds,phase,active_approach_queue,chosen_green_seconds,vehicles_in_network,total_queued_vehicles,average_accumulated_waiting_seconds,arrived_this_step
+0.0,0,0,,0,0,0,0
 1.0,0,0,,4,0,0.0,0
 2.0,0,0,,4,0,0.0,0
 3.0,0,0,,4,0,0.0,0
@@ -598,4 +599,3 @@ time_seconds,phase,active_approach_queue,chosen_green_seconds,vehicles_in_networ
 597.0,2,0,,49,4,0.51,0
 598.0,2,0,,49,4,0.592,0
 599.0,2,0,,49,4,0.673,0
-600.0,2,0,,49,4,0.755,0

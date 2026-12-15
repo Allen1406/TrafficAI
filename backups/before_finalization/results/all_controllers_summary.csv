@@ -1,0 +1,5 @@
+controller,runs,average_queue,average_waiting,average_vehicles_arrived,average_decisions
+RL,5,5.577333333333334,1.3874643333333334,467.2,45.0
+ML-Assisted,5,8.064,2.8259999999999996,461.8,
+Fixed,5,9.958400000000001,3.7856,451.6,
+Adaptive,5,10.119200000000001,4.3404,460.2,

@@ -95,10 +95,7 @@ def main():
                 "arrived_this_step"
             ])
 
-            while (
-                traci.simulation.getTime() < SIMULATION_END
-                and traci.simulation.getMinExpectedNumber() > 0
-            ):
+            while traci.simulation.getTime() < SIMULATION_END:
                 traci.simulationStep()
 
                 now = traci.simulation.getTime()
